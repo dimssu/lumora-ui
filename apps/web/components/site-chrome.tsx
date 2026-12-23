@@ -38,6 +38,7 @@ function Wordmark() {
 const navLinks = [
   { label: "Components", href: "/components" },
   { label: "Icons", href: "/icons" },
+  { label: "3D", href: "/3d" },
   { label: "Docs", href: "/docs" },
   { label: "Skill", href: "/skill" },
 ];
@@ -48,6 +49,7 @@ const footerColumns: FooterColumn[] = [
     links: [
       { label: "Components", href: "/components" },
       { label: "Icons", href: "/icons" },
+      { label: "3D icons", href: "/3d" },
       { label: "Documentation", href: "/docs" },
       { label: "Agent skill", href: "/skill" },
     ],
@@ -112,6 +114,14 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
         group: "Pages",
         keywords: ["icons", "glyphs"],
         onSelect: () => router.push("/icons"),
+      },
+      {
+        id: "page-3d",
+        label: "3D icons",
+        hint: "/3d",
+        group: "Pages",
+        keywords: ["3d", "clay", "emoji", "illustrations"],
+        onSelect: () => router.push("/3d"),
       },
       {
         id: "page-docs",

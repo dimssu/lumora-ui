@@ -44,6 +44,7 @@ import "@lumora/ui/styles.css";
 packages/ui      Component library (components, blocks, ai, lib, styles)
 packages/icons   Animated icon system
 packages/cli     `lumora` CLI + component registry
+packages/3d      `lumora-3d`, soft 3D icons and emojis
 apps/web         Docs & live playground (Next.js)
 skills/          Claude Skill for AI-assisted page composition
 ```

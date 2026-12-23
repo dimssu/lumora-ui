@@ -48,6 +48,12 @@ importers:
         specifier: ^5.7.0
         version: 5.9.3
 
+  packages/3d:
+    dependencies:
+      react:
+        specifier: '>=18.2.0'
+        version: 19.2.7
+
   packages/cli:
     devDependencies:
       '@types/node':

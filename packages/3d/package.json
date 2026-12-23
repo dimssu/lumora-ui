@@ -1,0 +1,49 @@
+{
+  "name": "lumora-3d",
+  "version": "0.1.0",
+  "description": "Soft 3D clay icons and emojis for React, with transparent WebP files you can use anywhere.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://lumoraui.dimssu.com/3d",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dimssu/lumora-ui.git",
+    "directory": "packages/3d"
+  },
+  "keywords": [
+    "3d",
+    "icons",
+    "illustrations",
+    "emoji",
+    "clay",
+    "react",
+    "webp"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./icons/*": {
+      "types": "./dist/icons/*.d.ts",
+      "default": "./dist/icons/*.js"
+    },
+    "./webp/*": "./webp/*",
+    "./manifest.json": "./dist/manifest.json"
+  },
+  "files": [
+    "dist",
+    "webp"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "node scripts/build-package.mjs",
+    "prepack": "node scripts/build-package.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=18.2.0"
+  }
+}

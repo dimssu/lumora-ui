@@ -4,8 +4,8 @@
   "private": true,
   "description": "Docs & live playground for Lumora UI.",
   "scripts": {
-    "dev": "next dev",
-    "prebuild": "node ../../scripts/build-skill-zip.mjs",
+    "dev": "node ../../scripts/sync-3d.mjs && next dev",
+    "prebuild": "node ../../scripts/build-skill-zip.mjs && node ../../scripts/sync-3d.mjs",
     "build": "pnpm run prebuild && next build",
     "start": "next start",
     "typecheck": "tsc --noEmit"

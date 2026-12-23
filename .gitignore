@@ -20,3 +20,6 @@ out/
 coverage/
 .turbo/
 .vercel
+
+# copied from packages/3d at build time
+apps/web/public/3d/

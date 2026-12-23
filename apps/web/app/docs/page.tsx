@@ -21,6 +21,7 @@ const sections = [
   { id: "motion", label: "Motion language" },
   { id: "anatomy", label: "Component anatomy" },
   { id: "ai", label: "AI components" },
+  { id: "three-d", label: "3D icons" },
   { id: "accessibility", label: "Accessibility" },
   { id: "next-steps", label: "Next steps" },
 ];
@@ -67,6 +68,15 @@ springs.drift; // stiffness 260 — tooltips, reveals, entrances
 springs.glide; // stiffness 170 — layout shifts, shared elements
 
 <motion.div transition={springs.drift} />`;
+
+const threeDInstallCode = `npm install lumora-3d`;
+
+const threeDUsageCode = `import { Rocket3D } from "lumora-3d/icons/rocket";
+
+<Rocket3D size={96} alt="Launch" />
+
+// or the file itself
+import rocket from "lumora-3d/webp/256/rocket.webp";`;
 
 const importCode = `// 1 — deep imports: individually addressable, tree-shakable
 import { Button } from "@lumora/ui/components/button";
@@ -338,6 +348,24 @@ export default function DocsPage() {
               network, no model, just the streaming contract:
             </P>
             <DocsChat />
+          </Section>
+
+          <Section id="three-d" title="3D icons" eyebrow="Artwork">
+            <P>
+              <Code>lumora-3d</Code> is a separate package of soft 3D icons and
+              emojis. Import each one from its own path, so your app ships only
+              the files it uses. Browse them in the{" "}
+              <Link href="/3d" className="text-[var(--lm-fg)] underline">
+                3D gallery
+              </Link>
+              .
+            </P>
+            <CodeBlock caption="terminal" code={threeDInstallCode} />
+            <CodeBlock caption="react" code={threeDUsageCode} />
+            <P>
+              The set is MIT licensed and contains no brand logos. Any brand
+              logos belong to their owners.
+            </P>
           </Section>
 
           <Section id="accessibility" title="Accessibility" eyebrow="Foundations">
